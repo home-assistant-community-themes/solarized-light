@@ -1,6 +1,6 @@
 # Solarized Light Theme
 
-[![Build Status](https://www.travis-ci.org/home-assistant-community-themes/solarized-light.svg?branch=master)](https://www.travis-ci.org/home-assistant-community-themes/solarized-light)
+[![Lint](https://github.com/home-assistant-community-themes/solarized-light/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/home-assistant-community-themes/solarized-light/actions/workflows/lint.yml)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/hacs/integration)
 
 > The Solarized Light Theme by snwtoy
